@@ -1,0 +1,36 @@
+body {
+	margin: 0;
+}
+
+div {
+	text-align: center;
+	color: white;
+}
+
+.parallax {
+	background-color: black;
+	background-attachment: fixed;
+	background-position: center center;
+	background-size: cover;
+	background-repeat: no-repeat;
+	height: 100vh;
+}
+
+.text {
+	position: relative;
+	top: 50%;
+    font-size: 50px;
+}
+
+.block {
+	background-color: black;
+	height: 1000px;
+}
+
+#img1 {
+	background-image: url("https://marxen-schumacher.de/wp-content/uploads/2022/02/Mercedes-AMG-GT-63-S-E-PERFORMANCE-1.jpg");
+}
+
+#img2 {
+	background-image: url("https://images.prismic.io/carwow/ZyJlbq8jQArT0CMt_LHDBMWM52024exterior12.jpg");
+}

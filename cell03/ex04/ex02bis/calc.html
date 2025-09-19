@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Calculator (ex02bis jQuery)</title>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script src="calc.js"></script>
+	<style>
+		body { font-family: system-ui, sans-serif; }
+		.container { max-width: 500px; margin: 40px auto; }
+		input, select { padding: 6px 10px; margin: 4px 0; }
+		#result { font-weight: 600; margin-top: 10px; }
+	</style>
+</head>
+<body>
+	<div class="container">
+		<p>Enter two numbers and choose an operation:</p>
+
+		<input type="text" id="firstNum" placeholder="First number" />
+		<select id="fallDown">
+			<option value="">Choose</option>
+			<option value="add">+</option>
+			<option value="less">-</option>
+			<option value="multi">*</option>
+			<option value="divi">/</option>
+			<option value="modul">%</option>
+		</select>
+		<input type="text" id="secNum" placeholder="Second number" />
+		<br />
+		<input type="submit" id="tryBtn" value="Try Me!" />
+		<p id="result"></p>
+	</div>
+</body>
+</html>
